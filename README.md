@@ -55,7 +55,7 @@ Forks and pull requests are welcome.
 
 ## 👤 Author
 
-**Arafat** (Edits by Arafat)
+**Arafat**
 
 ---
 
